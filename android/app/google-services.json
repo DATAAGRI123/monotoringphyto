@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "153280432752",
+    "project_id": "phyto-monitor",
+    "storage_bucket": "phyto-monitor.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:153280432752:android:8826f69c10c38eab0ac2b5",
+        "android_client_info": {
+          "package_name": "com.phytomonitor.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhNMZwKh1RF4quh4kVP80JT8mZeEZglb0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

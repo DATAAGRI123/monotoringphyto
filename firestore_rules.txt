@@ -1,0 +1,19 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Toutes les collections de l'app nécessitent une authentification
+    // (connexion anonyme Firebase activée au démarrage de l'app).
+    // L'authentification applicative réelle (email/mot de passe) reste
+    // gérée côté app via password_hash, mais ce document contient ce hash :
+    // il ne doit donc jamais être lisible/écrivable sans auth.
+    match /users/{docId} {
+      allow read, write: if request.auth != null;
+    }
+
+    match /{collection}/{docId} {
+      allow read, write: if request.auth != null
+                          && collection in ['parcelles', 'surveillances', 'cultures', 'varietes', 'ravageurs', 'culture_ravageur'];
+    }
+  }
+}

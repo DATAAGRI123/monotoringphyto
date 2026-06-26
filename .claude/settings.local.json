@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(flutter emulators 2>&1)",
+      "PowerShell(where.exe dart 2>$null; where.exe flutter 2>$null; $env:PATH -split ';' | Where-Object { $_ -match 'flutter|dart' })",
+      "PowerShell(cmd /c \"reg query HKCU\\\\Environment /v PATH 2>&1\")",
+      "PowerShell(cmd /c \"dir C:\\\\Users\\\\Lenovo\\\\AppData\\\\Local\\\\Programs /b 2>&1\")",
+      "Bash(flutter devices *)",
+      "Bash(flutter pub *)",
+      "Bash(flutter run *)",
+      "Bash(flutter analyze *)"
+    ]
+  }
+}
